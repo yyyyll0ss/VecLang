@@ -98,6 +98,7 @@ VecLang can also generalize to high-resolution scenes outside the benchmark. The
 - [x] Training information: [SFT / RL guide and V9 reward function](training/)
 - [x] Weights: [VecLang-4B on Hugging Face](https://huggingface.co/yyyllll/VecLang-4B)
 - [x] Dataset: [VecLang data on Baidu Netdisk](https://pan.baidu.com/s/1b9clAjJT_YWdQBrTR99MKg?pwd=paqs) · Extraction code: `paqs`
+- [x] Evaluation ground truth for WHU, CityScale, WB, and IRSAMap V2 is also available from the same [Baidu Netdisk link](https://pan.baidu.com/s/1b9clAjJT_YWdQBrTR99MKg?pwd=paqs).
 
 ## Quick Start
 
@@ -150,8 +151,8 @@ If you find this project useful, please consider citing our work:
   author={Yan, Yinglong and Yang, Yunkai and Wang, Haoyi and Fu, Wei and Wu, Linshan and Pan, Honghu and Xia, Shaobo and Zhang, Shanghang and Chen, Hao and Fang, Leyuan},
   journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
   year={2026},
-  url={https://arxiv.org/abs/2606.10701}
-  doi={10.1109/TPAMI.2026.3752281}
+  doi={10.1109/TPAMI.2026.3752281},
+  url={https://doi.org/10.1109/TPAMI.2026.3752281}
 }
 ```
 
